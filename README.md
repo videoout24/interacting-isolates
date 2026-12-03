@@ -18,8 +18,6 @@ Critical feedback, pointers to related work, alternative experimental designs an
 
 ## Attribution and reuse
 
-The proposal originated in a human-led dialogue with ChatGPT; AI assistance was used to organize, translate and edit the text. The human publisher should review the text and set the author metadata before release. No claim of institutional affiliation or verified priority is made. A license has intentionally not been selected: the publisher should choose one explicitly (for example CC BY 4.0 for the manuscripts).
-
----
-
-**По-русски:** открытое предложение сравнительного эксперимента над независимо развивающимися интеллектуальными системами. Приглашаются критика, ссылки на предшествующие работы и независимые реализации. Результатов экспериментов пока нет. Авторство и условия повторного использования определяет публикующий человек.
+**Status:** Open research proposal.
+**Experimental results:** No experiments have been conducted yet.
+**Authorship and reuse:** Determined by the person publishing this work.
