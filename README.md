@@ -8,7 +8,6 @@ Can independently evolving, resource-bounded agents discover and correct scienti
 - [Русская статья](ARTICLE.ru.md)
 - [Experimental protocol / Протокол эксперимента](PROTOCOL.md)
 - [References / Литература](REFERENCES.md)
-- [Short public announcements / Короткие посты](ANNOUNCEMENTS.md)
 
 The philosophical motivation is consciousness as a process rather than an intrinsic static property. The operational research question concerns continual abstraction, memory reduction and independent model revision; it is not a test of phenomenal consciousness.
 
